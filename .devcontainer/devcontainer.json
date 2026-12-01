@@ -1,0 +1,11 @@
+{
+  "name": "iLuc · site vitrine",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
+  "forwardPorts": [8642],
+  "portsAttributes": {
+    "8642": { "label": "Site iLuc", "onAutoForward": "openPreview" }
+  },
+  "postAttachCommand": {
+    "servidor": "python3 -m http.server 8642"
+  }
+}
